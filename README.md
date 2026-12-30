@@ -33,9 +33,11 @@ If you want to give a first look at AR.js potential, you can continue with this 
 -----
 
 
-⚡️ AR.js is coming in different builds. They are both maintained. They are exclusive.
+Choose one AR.js build for your framework and tracking mode. For A-Frame location-only scenes, match the build to the component names in your markup:
 
-Please import the one you need for your project, not both:
+- **A-Frame location only**:
+  - For `gps-camera` and `gps-entity-place`, use [aframe-ar-location-only.js](aframe/build/aframe-ar-location-only.js).
+  - For `gps-new-camera` and `gps-new-entity-place`, use [aframe-ar-new-location-only.js](aframe/build/aframe-ar-new-location-only.js).
 
 - **AR.js with Image Tracking + Location Based AR (AFRAME):**
 
